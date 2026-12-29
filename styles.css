@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #fbf7f1; color: #2b2018; }
+main { max-width: 480px; margin: 0 auto; padding: 16px; }
+h3 { border-bottom: 1px solid #d8c8b4; padding-bottom: 4px; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; }
