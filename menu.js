@@ -22,6 +22,7 @@ function renderMenu(items) {
     const list = document.createElement('ul');
     for (const item of items.filter((i) => i.category === category)) {
       const row = document.createElement('li');
+      row.dataset.price = item.price;
       const name = document.createElement('span');
       name.textContent = item.name;
       const price = document.createElement('span');
